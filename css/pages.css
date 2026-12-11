@@ -1,0 +1,222 @@
+/* ==========================================================================
+   ShopSphere Inner Pages — Discovery, Details, Cart, Wishlist, Checkout, Info
+   ========================================================================== */
+
+.ss-page-hero {
+  background-color: var(--ss-beige-light);
+  border-bottom: 1px solid var(--ss-border);
+  padding-block: 2.5rem;
+}
+
+.ss-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.82rem;
+  color: var(--ss-muted);
+  margin-bottom: 0.65rem;
+}
+
+.ss-breadcrumb a:hover {
+  color: var(--ss-espresso);
+}
+
+/* Discovery Controls Bar */
+.ss-discovery-bar {
+  background-color: var(--ss-white);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-md);
+  padding: 1rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.ss-select {
+  height: 40px;
+  border-radius: var(--ss-radius-sm);
+  border: 1px solid var(--ss-border);
+  background-color: var(--ss-ivory-soft);
+  color: var(--ss-espresso);
+  font-size: 0.86rem;
+  padding-inline: 0.85rem;
+}
+
+.ss-select:focus {
+  border-color: var(--ss-gold);
+  box-shadow: 0 0 0 3px var(--ss-gold-soft);
+  outline: none;
+}
+
+/* Product Details Page */
+.ss-pdp-gallery {
+  background-color: var(--ss-white);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-lg);
+  padding: 1.5rem;
+}
+
+.ss-pdp-main-img-wrap {
+  aspect-ratio: 1 / 1;
+  background-color: var(--ss-beige-light);
+  border-radius: var(--ss-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.ss-pdp-main-img {
+  max-height: 420px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.ss-pdp-thumbs {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.ss-pdp-thumb {
+  width: 74px;
+  height: 74px;
+  border-radius: var(--ss-radius-sm);
+  border: 2px solid var(--ss-border);
+  background-color: var(--ss-beige-light);
+  padding: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color var(--ss-transition-fast);
+}
+
+.ss-pdp-thumb.active,
+.ss-pdp-thumb:hover {
+  border-color: var(--ss-gold);
+}
+
+.ss-pdp-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.ss-pdp-info-card {
+  background-color: var(--ss-white);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-lg);
+  padding: 2rem;
+}
+
+.ss-stock-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--ss-radius-pill);
+}
+
+.ss-stock-pill.in-stock {
+  background-color: var(--ss-success-soft);
+  color: var(--ss-success);
+}
+
+.ss-stock-pill.low-stock {
+  background-color: var(--ss-gold-soft);
+  color: #8E6826;
+}
+
+.ss-stock-pill.out-stock {
+  background-color: var(--ss-danger-soft);
+  color: var(--ss-danger);
+}
+
+/* Checkout & Forms */
+.ss-surface-card {
+  background-color: var(--ss-white);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--ss-shadow-xs);
+}
+
+.ss-form-label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ss-espresso);
+  margin-bottom: 0.4rem;
+}
+
+.ss-form-control {
+  height: 46px;
+  border-radius: var(--ss-radius-sm);
+  border: 1px solid var(--ss-border);
+  background-color: var(--ss-ivory-soft);
+  color: var(--ss-espresso);
+  font-size: 0.92rem;
+  padding-inline: 0.95rem;
+}
+
+.ss-form-control:focus {
+  background-color: var(--ss-white);
+  border-color: var(--ss-gold);
+  box-shadow: 0 0 0 3px var(--ss-gold-soft);
+}
+
+textarea.ss-form-control {
+  height: auto;
+  padding-block: 0.75rem;
+}
+
+.ss-payment-option {
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-md);
+  padding: 1rem 1.15rem;
+  background-color: var(--ss-ivory-soft);
+  cursor: pointer;
+  transition: all var(--ss-transition-fast);
+}
+
+.ss-payment-option:hover {
+  border-color: var(--ss-gold);
+}
+
+.ss-payment-option.selected {
+  background-color: var(--ss-white);
+  border-color: var(--ss-espresso);
+  box-shadow: var(--ss-shadow-xs);
+}
+
+/* Order Success Card */
+.ss-success-card {
+  max-width: 720px;
+  margin-inline: auto;
+  background-color: var(--ss-white);
+  border: 1px solid var(--ss-border);
+  border-radius: var(--ss-radius-xl);
+  padding: 2.75rem 2.25rem;
+  box-shadow: var(--ss-shadow-md);
+}
+
+.ss-success-check {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background-color: var(--ss-success-soft);
+  color: var(--ss-success);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curated Collections — ShopSphere</title>
+  <meta name="description" content="Explore ShopSphere's full luxury catalog across Electronics, Fashion, Home & Living, Beauty, Footwear, and Accessories." />
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/shopsphere-mark.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <div id="ssHeaderMount"></div>
+
+  <main>
+    <section class="ss-page-hero">
+      <div class="ss-container">
+        <div class="ss-breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span>Collections</span>
+        </div>
+        <div class="d-flex flex-wrap align-items-end justify-content-between gap-3">
+          <div>
+            <h1 class="font-heading h2 mb-1" id="ssCatalogHeading">All Curated Collections</h1>
+            <p class="text-muted small mb-0" id="ssCatalogCount">Loading curated catalog...</p>
+          </div>
+          <span class="ss-demo-note">
+            <i class="bi bi-info-circle"></i>
+            Demo INR (₹) pricing &bull; Powered by DummyJSON Catalog
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="ss-section pt-4">
+      <div class="ss-container">
+        <div class="ss-discovery-bar">
+          <div class="ss-filter-tabs" id="ssCatalogCategoryTabs" aria-label="Category filter"></div>
+
+          <div class="d-flex align-items-center gap-2 ms-auto">
+            <label for="ssCatalogSort" class="small text-muted fw-medium text-nowrap">Sort by:</label>
+            <select id="ssCatalogSort" class="ss-select" aria-label="Sort products">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating-desc">Highest Rated</option>
+              <option value="discount-desc">Biggest Savings</option>
+            </select>
+            <button type="button" id="ssClearFiltersBtn" class="ss-btn ss-btn-outline ss-btn-sm text-nowrap">
+              Clear Filters
+            </button>
+          </div>
+        </div>
+
+        <div class="ss-product-grid" id="ssCatalogGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ssFooterMount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../js/app.js"></script>
+</body>
+</html>

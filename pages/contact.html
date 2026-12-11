@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — ShopSphere</title>
+  <meta name="description" content="Connect with ShopSphere's 24/7 customer concierge for styling assistance, order walkthroughs, or feedback." />
+  <link rel="icon" type="image/svg+xml" href="../assets/logo/shopsphere-mark.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <div id="ssHeaderMount"></div>
+
+  <main>
+    <section class="ss-page-hero">
+      <div class="ss-container">
+        <div class="ss-breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span>Contact</span>
+        </div>
+        <h1 class="font-heading h2 mb-1">We're Always Here for You</h1>
+        <p class="text-muted small mb-0">24/7 concierge support for your ShopSphere experience.</p>
+      </div>
+    </section>
+
+    <section class="ss-section">
+      <div class="ss-container">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="ss-surface-card h-100">
+              <span class="ss-eyebrow">Concierge Desk</span>
+              <h3 class="font-heading mb-3">Get in Touch</h3>
+              <p class="small text-muted mb-4">
+                Have a question about a piece in our collection, shipping eligibility, or demo walkthrough? Drop us a note anytime.
+              </p>
+
+              <div class="d-flex flex-column gap-3">
+                <div class="d-flex align-items-start gap-3">
+                  <span class="ss-benefit-icon"><i class="bi bi-geo-alt"></i></span>
+                  <div>
+                    <div class="fw-semibold small">Flagship Studio (Demo)</div>
+                    <div class="small text-muted">42 Lavelle Road, Bengaluru 560001, India</div>
+                  </div>
+                </div>
+                <div class="d-flex align-items-start gap-3">
+                  <span class="ss-benefit-icon"><i class="bi bi-envelope"></i></span>
+                  <div>
+                    <div class="fw-semibold small">Concierge Email</div>
+                    <div class="small text-muted">concierge@shopsphere.demo</div>
+                  </div>
+                </div>
+                <div class="d-flex align-items-start gap-3">
+                  <span class="ss-benefit-icon"><i class="bi bi-telephone"></i></span>
+                  <div>
+                    <div class="fw-semibold small">Support Hours</div>
+                    <div class="small text-muted">24/7 Assistance &bull; +91 80 0000 2026 (Demo)</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="ss-surface-card">
+              <h3 class="font-heading mb-3">Send a Message</h3>
+              <form id="ssContactForm" class="row g-3" novalidate>
+                <div class="col-md-6">
+                  <label for="contactName" class="ss-form-label">Your Name *</label>
+                  <input type="text" id="contactName" name="contactName" class="form-control ss-form-control" placeholder="e.g. Meera Nair" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="contactEmail" class="ss-form-label">Email Address *</label>
+                  <input type="email" id="contactEmail" name="contactEmail" class="form-control ss-form-control" placeholder="meera@example.in" required />
+                </div>
+                <div class="col-12">
+                  <label for="contactMessage" class="ss-form-label">Message *</label>
+                  <textarea id="contactMessage" name="contactMessage" rows="5" class="form-control ss-form-control" placeholder="Tell us how we can assist you..." required></textarea>
+                </div>
+                <div class="col-12" id="ssContactStatus"></div>
+                <div class="col-12">
+                  <button type="submit" class="ss-btn ss-btn-primary">
+                    Send Message <i class="bi bi-send"></i>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ssFooterMount"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="../js/app.js"></script>
+</body>
+</html>
